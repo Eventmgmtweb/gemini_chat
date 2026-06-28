@@ -1,0 +1,11 @@
+# Secrets — never commit your real API key
+.env
+
+# Python virtual environment
+venv/
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
